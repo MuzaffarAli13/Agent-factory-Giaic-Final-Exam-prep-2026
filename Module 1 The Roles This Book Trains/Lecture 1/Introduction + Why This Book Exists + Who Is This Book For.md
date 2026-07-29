@@ -29,4 +29,5 @@ Key Takeaway
 
 Before learning AI tools, understand where the AI industry is going and what role you want to play.
 
-[Quiz](https://forms.gle/W8hoi3fcjxN741qWA)
+Quiz 👉: [https://forms.gle/W8hoi3fcjxN741qWA](https://forms.gle/W8hoi3fcjxN741qWA)
+
