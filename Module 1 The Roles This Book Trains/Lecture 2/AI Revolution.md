@@ -57,4 +57,4 @@ The **AI Revolution** is transforming how businesses and people work. Instead of
 
 **Test your understanding by taking the quiz.**
 
-👉 **Quiz Link:** 
+👉 **Quiz Link:** https://forms.gle/Vm9wh9swfv28eRwf9
